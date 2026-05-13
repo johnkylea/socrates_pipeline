@@ -9,7 +9,7 @@ This project creates a chain of 10 sequential "Socrates" agents that engage in d
 
 ## ✨ Features
 
-- **Sequential Deep Reflection**: 10 Socrates agents thinking one after another
+- **Sequential Deep Reflection**: 10 agents thinking one after another
 - **True Hand-off**: Each agent receives and builds upon the previous agent's full conclusions
 - **Configurable Thinking Time**: Choose how long each agent reflects (e.g. 0.5 minutes, 5 minutes, etc.)
 - **Local-first**: Runs entirely with Ollama (no API costs)
@@ -38,9 +38,10 @@ cd socrates_pipeline
 
 pip install -r requirements.txt
 
-### 3. Full instructions to run (from a new terminal on Mac)
+### 3. Easy instructions to run (starting from a new terminal window)
 
-1. Go to folder where program lives
+1. Go to folder where program lives:
+cd ~/foldername
 2. Run:
 python3 -m venv venv
 3. Run:

@@ -14,11 +14,11 @@ This project creates a chain of 10 sequential "Socrates" agents that engage in d
 - **Configurable Thinking Time**: Choose how long each agent reflects (e.g. 0.5 minutes, 5 minutes, etc.)
 - **Local-first**: Runs entirely with Ollama (no API costs)
 - **Clean Markdown Output**: Final synthesis saved automatically
-- **Simple & Readable**: Easy to handle finaly synopsis to save you time
+- **Simple & Readable**: Easy to handle final synopsis to save you time
 
 ---
 Made by: John Apostolides
-With handy assistance of: Grok
+With handy assistance of: Grok (xAI)
 ---
 
 ## 🚀 Quick Start
@@ -31,6 +31,7 @@ With handy assistance of: Grok
 ### 2. Installation
 
 ```bash
+
 git clone https://github.com/johnkylea/socrates_pipeline.git
 
 cd socrates_pipeline

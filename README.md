@@ -1,6 +1,6 @@
 # Socrates Cognition Pipeline
 
-**A single-agent deep cognition pipeline disguised as a 10-agent system.**
+** Insight generator.**
 
 This project creates a chain of 10 sequential "Socrates" agents that engage in deep, time-limited, reflective thinking on any topic you choose. Each agent builds upon the conclusions of the previous one, creating a powerful cognitive deepening process.
 

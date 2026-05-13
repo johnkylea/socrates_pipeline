@@ -31,8 +31,9 @@ With handy assistance of: Grok
 ### 2. Installation
 
 ```bash
-git clone https://github.com/yourusername/socrates-cognition.git
-cd socrates-cognition
+git clone https://github.com/johnkylea/socrates_pipeline.git
+
+cd socrates_pipeline
 
 pip install -r requirements.txt
 
